@@ -1,6 +1,6 @@
 [versions]
-projectVersion = "1.1.4"
-projectVersionCode = "13"
+projectVersion = "1.1.5"
+projectVersionCode = "14"
 
 agp = "8.12.3"
 
